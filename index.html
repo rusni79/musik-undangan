@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musik Undangan</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: transparent;
+      font-family: Georgia, serif;
+      color: #fff;
+    }
+    .player {
+      text-align: center;
+      padding: 30px;
+      width: 280px;
+      border: 1px solid #d8bd79;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #073b2e, #145c45, #092b23);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    }
+    h2 {
+      color: #e8d39a;
+      font-size: 20px;
+    }
+    button {
+      background: #d8bd79;
+      color: #123c30;
+      border: none;
+      padding: 12px 26px;
+      border-radius: 30px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #f3dfaa;
+    }
+    p {
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="player">
+    <div style="font-size:32px;color:#e8d39a">♪</div>
+    <h2>Alhamdulillah Every Day</h2>
+    <p>Musik Pengiring Undangan</p>
+
+    <audio id="musik" preload="auto" loop>
+      <source src="abdul2025-alhamdulillah-every-day-421339.mp3" type="audio/mpeg">
+    </audio>
+
+    <button onclick="putarMusik()" id="tombol">▶ Putar Musik</button>
+  </div>
+
+  <script>
+    const musik = document.getElementById("musik");
+    const tombol = document.getElementById("tombol");
+
+    function putarMusik() {
+      if (musik.paused) {
+        musik.play();
+        tombol.innerHTML = "Ⅱ Jeda Musik";
+      } else {
+        musik.pause();
+        tombol.innerHTML = "▶ Putar Musik";
+      }
+    }
+  </script>
+
+</body>
+</html>
